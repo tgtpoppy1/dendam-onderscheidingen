@@ -1,0 +1,233 @@
+{
+    "Onderscheidingen voor Moed": [
+        {
+            "name": "Ereteken voor Moed",
+            "label": "De hoogste onderscheiding van de Dendam Politie. Toegekend voor een individuele daad van uitzonderlijke moed, verricht tijdens de dienst met groot en levensbedreigend persoonlijk risico.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Ereteken-voor-Moed.png"
+        },
+        {
+            "name": "Medaille voor Levensbehoud",
+            "label": "Toegekend aan een politiemedewerker die met uitzonderlijk inzicht en een weloverwogen optreden, boven de normale plicht uit, het leven van een ander heeft beschermd tijdens een gevaarlijke situatie.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Medaille-voor-Levensbehoud.png"
+        },
+        {
+            "name": "Politiemedaille voor Dapperheid",
+            "label": "Toegekend voor een individuele daad van dapperheid tijdens de dienst, die niet de uitzonderlijke maatstaf van het Ereteken voor Moed haalt.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Politiemedaille-voor-Dapperheid.png"
+        },
+        {
+            "name": "Politiester",
+            "label": "Toegekend aan medewerkers die met uitstekend oordeelsvermogen en goede tactiek een gevaarlijke of gespannen situatie hebben gede-escaleerd.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Politiester.png"
+        },
+        {
+            "name": "Reddingsmedaille",
+            "label": "Toegekend voor het redden, of een poging tot redden, van een collega of burger uit acuut gevaar.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Reddingsmedaille.png"
+        }
+    ],
+    "Onderscheidingen voor Verdienste": [
+        {
+            "name": "Kruis voor Uitzonderlijke Verdienste",
+            "label": "De hoogste onderscheiding voor verdienste. Toegekend aan medewerkers die uitzonderlijke diensten hebben verleend in een functie van grote verantwoordelijkheid of groot belang voor de politie.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Kruis-voor-Uitzonderlijke-Verdienste.png"
+        },
+        {
+            "name": "Medaille voor Verdienste",
+            "label": "Toegekend voor uitzonderlijke diensten in een verantwoordelijke functie, in mindere mate dan vereist voor het Kruis voor Uitzonderlijke Verdienste.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Medaille-voor-Verdienste.png"
+        },
+        {
+            "name": "Medaille voor Bijzondere Prestatie",
+            "label": "Vooral bedoeld voor burgerpersoneel (meldkamer, administratie, ondersteuning). Toegekend voor langdurige uitstekende inzet of één bijzondere prestatie.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Medaille-Burgerpersoneel.png"
+        },
+        {
+            "name": "Integriteitsmedaille",
+            "label": "Toegekend aan medewerkers die voorbeeldige integriteit hebben getoond, vooral wanneer dat bijzondere moed en karaktersterkte vroeg tegen grote weerstand in.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Integriteitsmedaille.png"
+        },
+        {
+            "name": "Medaille Wijkpolitie",
+            "label": "Toegekend aan medewerkers die samen met de wijk een belangrijk probleem hebben opgelost of zich bijzonder hebben ingezet voor de band tussen politie en burger.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Medaille-Wijkpolitie.png"
+        },
+        {
+            "name": "Medaille voor Menselijkheid",
+            "label": "Toegekend aan agenten die in hun dagelijkse werk groot medeleven hebben getoond en zich bijzonder hebben ingezet voor hun medemens.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Medaille-voor-Menselijkheid.png"
+        }
+    ],
+    "Eenheidsvermeldingen": [
+        {
+            "name": "Eenheidsvermelding van de Korpsleiding",
+            "label": "De hoogste onderscheiding voor een eenheid. Toegekend aan een team of afdeling waarvan de leden als team uitzonderlijke moed of inzet hebben getoond.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Eenheidsvermelding-Korpsleiding.png"
+        },
+        {
+            "name": "Eervolle Eenheidsvermelding",
+            "label": "Toegekend aan een team of afdeling voor moed of uitstekende inzet als team, in mindere mate dan vereist voor de Eenheidsvermelding van de Korpsleiding.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Eervolle-Eenheidsvermelding.png"
+        }
+    ],
+    "Eervolle Vermeldingen": [
+        {
+            "name": "Lint Eervolle Vermelding",
+            "label": "Mag gedragen worden zodra een medewerker 10 eervolle vermeldingen heeft ontvangen. Bedankjes van burgers en interne vermeldingen tellen mee.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Eervolle-Vermelding.png"
+        },
+        {
+            "name": "Lint Eervolle Vermelding (met bronzen ster)",
+            "label": "Mag gedragen worden zodra een medewerker 25 eervolle vermeldingen heeft ontvangen. Bedankjes van burgers en interne vermeldingen tellen mee.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Eervolle-Vermelding-1.png"
+        },
+        {
+            "name": "Lint Eervolle Vermelding (met zilveren ster)",
+            "label": "Mag gedragen worden zodra een medewerker 50 eervolle vermeldingen heeft ontvangen. Bedankjes van burgers en interne vermeldingen tellen mee.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Eervolle-Vermelding-2.png"
+        },
+        {
+            "name": "Lint Eervolle Vermelding (met gouden ster)",
+            "label": "Mag gedragen worden zodra een medewerker 100 eervolle vermeldingen heeft ontvangen. Bedankjes van burgers en interne vermeldingen tellen mee.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Eervolle-Vermelding-3.png"
+        }
+    ],
+    "Dienstlinten": [
+        {
+            "name": "Lint Basispolitie",
+            "label": "1 maand actieve dienst bij de politie.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Basispolitie.png"
+        },
+        {
+            "name": "Lint Basispolitie (met bronzen eikenloof)",
+            "label": "3 maanden actieve dienst bij de politie.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Basispolitie-1.png"
+        },
+        {
+            "name": "Lint Basispolitie (met zilveren ster)",
+            "label": "6 maanden actieve dienst bij de politie.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Basispolitie-2.png"
+        },
+        {
+            "name": "Lint Basispolitie (met gouden ster)",
+            "label": "12 maanden actieve dienst bij de politie.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Basispolitie-3.png"
+        },
+        {
+            "name": "Lint Recherche",
+            "label": "1 maand actieve dienst bij de recherche.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Recherche.png"
+        },
+        {
+            "name": "Lint Recherche (met bronzen eikenloof)",
+            "label": "3 maanden actieve dienst bij de recherche.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Recherche-1.png"
+        },
+        {
+            "name": "Lint Recherche (met zilveren ster)",
+            "label": "6 maanden actieve dienst bij de recherche.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Recherche-2.png"
+        },
+        {
+            "name": "Lint Recherche (met gouden ster)",
+            "label": "12 maanden actieve dienst bij de recherche.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-Recherche-3.png"
+        },
+        {
+            "name": "Lint DSI",
+            "label": "1 maand actieve dienst bij de Dienst Speciale Interventies (DSI).",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-DSI.png"
+        },
+        {
+            "name": "Lint DSI (met bronzen eikenloof)",
+            "label": "3 maanden actieve dienst bij de Dienst Speciale Interventies (DSI).",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-DSI-1.png"
+        },
+        {
+            "name": "Lint DSI (met zilveren ster)",
+            "label": "6 maanden actieve dienst bij de Dienst Speciale Interventies (DSI).",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-DSI-2.png"
+        },
+        {
+            "name": "Lint DSI (met gouden ster)",
+            "label": "12 maanden actieve dienst bij de Dienst Speciale Interventies (DSI).",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Lint-DSI-3.png"
+        },
+        {
+            "name": "Brevet Recherche",
+            "label": "Toegekend aan medewerkers die de opleiding tot rechercheur met goed gevolg hebben afgerond.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Brevet-Recherche.png"
+        },
+        {
+            "name": "Brevet DSI",
+            "label": "Toegekend aan medewerkers die de selectie en opleiding voor de Dienst Speciale Interventies (DSI) met goed gevolg hebben afgerond.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Brevet-DSI.png"
+        }
+    ],
+    "Inzetten": [
+        {
+            "name": "Herinneringslint Oprichting Dendam",
+            "label": "Voor alle medewerkers die bij de start van Dendam Roleplay al in dienst waren: de leden van het eerste uur.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Herinneringslint-Oprichting.png"
+        },
+        {
+            "name": "Herinneringslint Koningsdag",
+            "label": "Voor medewerkers die zijn ingezet tijdens het Koningsdag-evenement.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Herinneringslint-Koningsdag.png"
+        },
+        {
+            "name": "Herinneringslint Jaarwisseling",
+            "label": "Voor medewerkers die dienst hebben gedraaid tijdens de jaarwisseling (oud en nieuw).",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Herinneringslint-Jaarwisseling.png"
+        },
+        {
+            "name": "Herinneringslint Grootschalig Optreden",
+            "label": "Voor medewerkers die zijn ingezet bij een grootschalig incident waarvoor een SGBO (Staf Grootschalig en Bijzonder Optreden) is opgestart.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Herinneringslint-SGBO.png"
+        },
+        {
+            "name": "Herinneringslint Rampenbestrijding",
+            "label": "Voor medewerkers die zijn ingezet bij een ramp of crisis (bijvoorbeeld storm, overstroming of grote brand).",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Herinneringslint-Rampenbestrijding.png"
+        }
+    ],
+    "Wapenkwalificaties": [
+        {
+            "name": "Kwalificatielint Automatisch Wapen",
+            "label": "Voor medewerkers die gekwalificeerd zijn voor het gebruik van het automatisch wapen (MP).",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Kwalificatie-Automatisch-Wapen.png"
+        },
+        {
+            "name": "Kwalificatielint Stroomstootwapen",
+            "label": "Voor medewerkers die gekwalificeerd zijn voor het gebruik van het stroomstootwapen (taser).",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Kwalificatie-Taser.png"
+        },
+        {
+            "name": "Schietvaardigheidsbadge Meester",
+            "label": "Behaald met 290 of meer van de 300 punten bij drie IBT-schiettrainingen achter elkaar. Houders van deze badge ontvangen €400 extra per salarisuitbetaling.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Schietbadge-Meester.png"
+        },
+        {
+            "name": "Schietvaardigheidsbadge Goud",
+            "label": "Behaald met 280 van de 300 punten bij de IBT-schiettraining. Houders van deze badge ontvangen €200 extra per salarisuitbetaling.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Schietbadge-Goud.png"
+        },
+        {
+            "name": "Schietvaardigheidsbadge Zilver",
+            "label": "Behaald met 255 van de 300 punten bij de IBT-schiettraining. Houders van deze badge ontvangen €100 extra per salarisuitbetaling.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Schietbadge-Zilver.png"
+        },
+        {
+            "name": "Schietvaardigheidsbadge Brons",
+            "label": "Behaald met 225 van de 300 punten bij de IBT-schiettraining. Houders van deze badge ontvangen €50 extra per salarisuitbetaling.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Schietbadge-Brons.png"
+        }
+    ],
+    "Overig": [
+        {
+            "name": "Draagteken Gewonden",
+            "label": "Toegekend aan medewerkers die tijdens een inzet in dienst gewond zijn geraakt door het handelen van een verdachte.",
+            "imgurl": "https://raw.githubusercontent.com/tgtpoppy1/dendam-onderscheidingen/main/png/Dendam-Draagteken-Gewonden.png"
+        }
+    ]
+}
